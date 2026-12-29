@@ -1,10 +1,16 @@
 # atlas-049-beatrice-vst
 
-Beatrice real-time neural voice-conversion VST3
+**Vocal double** · Double a vocal with moving pitch and formants.
+
+![Atlas 049 Vocal double CLAP editor with Pitch, Vowel, Breath and Blend controls](docs/screenshot.png)
+
+[More in Modulation and pitch](https://github.com/offlineartisan/gedk-atlas#modulation-and-pitch) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [prj-beatrice/beatrice-vst](https://github.com/prj-beatrice/beatrice-vst) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Beatrice real-time neural voice-conversion VST3
 
 ## Download (Linux & macOS CLAP)
 
